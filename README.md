@@ -2,12 +2,14 @@
 
 **English** · [Deutsch](README.de.md)
 
+> **Discontinued (December 2026).** This repository is archived and no longer developed, like webtrees-gedcom7-lab.
+> The code stays here as a reference.
+>
 > **This is the 2.x line of api4webtrees for [webtrees-gedcom7-lab](https://github.com/thobgg/webtrees-gedcom7-lab)**, an
 > experiment in which webtrees stores GEDCOM 7.0 natively. It is not an official webtrees module and not meant for
 > everyday use. The module for webtrees 2.2 and 2.3 (GEDCOM 5.5.1) is
-> [api4webtrees](https://github.com/thobgg/api4webtrees). The desktop programs for this line, wtWin7, wtTux7 and
-> wtMac7, are built on request in [app4webtrees](https://github.com/thobgg/app4webtrees#wtwin7-wttux7-and-wtmac7-an-experiment-for-gedcom-70);
-> wtAnd works with both lines.
+> [api4webtrees](https://github.com/thobgg/api4webtrees). The desktop programs for this line, wtWin7 and wtTux7,
+> were last built as [1.55.4](https://github.com/thobgg/app4webtrees/releases/tag/wtwin7-1.55.4) from app4webtrees.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/thobgg/app4webtrees/main/docs/icon/icon-512.png" alt="wtAnd logo" width="112">
